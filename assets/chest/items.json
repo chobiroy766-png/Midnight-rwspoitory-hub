@@ -1,0 +1,2398 @@
+[
+ {
+  "id": "bf_rocket_fruit",
+  "name": "Rocket Fruit",
+  "rarity": "common",
+  "game": "BF"
+ },
+ {
+  "id": "bf_spin_fruit",
+  "name": "Spin Fruit",
+  "rarity": "common",
+  "game": "BF"
+ },
+ {
+  "id": "bf_blade_fruit",
+  "name": "Blade Fruit",
+  "rarity": "common",
+  "game": "BF"
+ },
+ {
+  "id": "bf_spring_fruit",
+  "name": "Spring Fruit",
+  "rarity": "common",
+  "game": "BF"
+ },
+ {
+  "id": "bf_bomb_fruit",
+  "name": "Bomb Fruit",
+  "rarity": "common",
+  "game": "BF"
+ },
+ {
+  "id": "bf_smoke_fruit",
+  "name": "Smoke Fruit",
+  "rarity": "common",
+  "game": "BF"
+ },
+ {
+  "id": "bf_spike_fruit",
+  "name": "Spike Fruit",
+  "rarity": "common",
+  "game": "BF"
+ },
+ {
+  "id": "bf_chop_fruit",
+  "name": "Chop Fruit",
+  "rarity": "common",
+  "game": "BF"
+ },
+ {
+  "id": "bf_katana",
+  "name": "Katana",
+  "rarity": "common",
+  "game": "BF"
+ },
+ {
+  "id": "bf_cutlass",
+  "name": "Cutlass",
+  "rarity": "common",
+  "game": "BF"
+ },
+ {
+  "id": "bf_kilo_fruit",
+  "name": "Kilo Fruit",
+  "rarity": "common",
+  "game": "BF"
+ },
+ {
+  "id": "bf_dual_katana",
+  "name": "Dual Katana",
+  "rarity": "common",
+  "game": "BF"
+ },
+ {
+  "id": "bf_flame_fruit",
+  "name": "Flame Fruit",
+  "rarity": "uncommon",
+  "game": "BF"
+ },
+ {
+  "id": "bf_ice_fruit",
+  "name": "Ice Fruit",
+  "rarity": "uncommon",
+  "game": "BF"
+ },
+ {
+  "id": "bf_sand_fruit",
+  "name": "Sand Fruit",
+  "rarity": "uncommon",
+  "game": "BF"
+ },
+ {
+  "id": "bf_dark_fruit",
+  "name": "Dark Fruit",
+  "rarity": "uncommon",
+  "game": "BF"
+ },
+ {
+  "id": "bf_diamond_fruit",
+  "name": "Diamond Fruit",
+  "rarity": "uncommon",
+  "game": "BF"
+ },
+ {
+  "id": "bf_eagle_fruit",
+  "name": "Eagle Fruit",
+  "rarity": "uncommon",
+  "game": "BF"
+ },
+ {
+  "id": "bf_triple_katana",
+  "name": "Triple Katana",
+  "rarity": "uncommon",
+  "game": "BF"
+ },
+ {
+  "id": "bf_iron_mace",
+  "name": "Iron Mace",
+  "rarity": "uncommon",
+  "game": "BF"
+ },
+ {
+  "id": "bf_falcon_fruit",
+  "name": "Falcon Fruit",
+  "rarity": "uncommon",
+  "game": "BF"
+ },
+ {
+  "id": "bf_revive_fruit",
+  "name": "Revive Fruit",
+  "rarity": "uncommon",
+  "game": "BF"
+ },
+ {
+  "id": "bf_shark_saw",
+  "name": "Shark Saw",
+  "rarity": "uncommon",
+  "game": "BF"
+ },
+ {
+  "id": "bf_pipe",
+  "name": "Pipe",
+  "rarity": "uncommon",
+  "game": "BF"
+ },
+ {
+  "id": "bf_longsword",
+  "name": "Longsword",
+  "rarity": "uncommon",
+  "game": "BF"
+ },
+ {
+  "id": "bf_trident",
+  "name": "Trident",
+  "rarity": "uncommon",
+  "game": "BF"
+ },
+ {
+  "id": "bf_dual_headed_blade",
+  "name": "Dual-Headed Blade",
+  "rarity": "uncommon",
+  "game": "BF"
+ },
+ {
+  "id": "bf_wardens_sword",
+  "name": "Wardens Sword",
+  "rarity": "uncommon",
+  "game": "BF"
+ },
+ {
+  "id": "bf_twin_hooks",
+  "name": "Twin Hooks",
+  "rarity": "uncommon",
+  "game": "BF"
+ },
+ {
+  "id": "bf_flail",
+  "name": "Flail",
+  "rarity": "uncommon",
+  "game": "BF"
+ },
+ {
+  "id": "bf_light_fruit",
+  "name": "Light Fruit",
+  "rarity": "rare",
+  "game": "BF"
+ },
+ {
+  "id": "bf_rubber_fruit",
+  "name": "Rubber Fruit",
+  "rarity": "rare",
+  "game": "BF"
+ },
+ {
+  "id": "bf_magma_fruit",
+  "name": "Magma Fruit",
+  "rarity": "rare",
+  "game": "BF"
+ },
+ {
+  "id": "bf_ghost_fruit",
+  "name": "Ghost Fruit",
+  "rarity": "rare",
+  "game": "BF"
+ },
+ {
+  "id": "bf_barrier_fruit",
+  "name": "Barrier Fruit",
+  "rarity": "rare",
+  "game": "BF"
+ },
+ {
+  "id": "bf_gravity_blade",
+  "name": "Gravity Blade",
+  "rarity": "rare",
+  "game": "BF"
+ },
+ {
+  "id": "bf_soul_cane",
+  "name": "Soul Cane",
+  "rarity": "rare",
+  "game": "BF"
+ },
+ {
+  "id": "bf_door_fruit",
+  "name": "Door Fruit",
+  "rarity": "rare",
+  "game": "BF"
+ },
+ {
+  "id": "bf_dragon_trident",
+  "name": "Dragon Trident",
+  "rarity": "rare",
+  "game": "BF"
+ },
+ {
+  "id": "bf_bisento",
+  "name": "Bisento",
+  "rarity": "rare",
+  "game": "BF"
+ },
+ {
+  "id": "bf_saishi",
+  "name": "Saishi",
+  "rarity": "rare",
+  "game": "BF"
+ },
+ {
+  "id": "bf_oroshi",
+  "name": "Oroshi",
+  "rarity": "rare",
+  "game": "BF"
+ },
+ {
+  "id": "bf_shark_anchor",
+  "name": "Shark Anchor",
+  "rarity": "rare",
+  "game": "BF"
+ },
+ {
+  "id": "bf_pole",
+  "name": "Pole",
+  "rarity": "rare",
+  "game": "BF"
+ },
+ {
+  "id": "bf_spikey_trident",
+  "name": "Spikey Trident",
+  "rarity": "rare",
+  "game": "BF"
+ },
+ {
+  "id": "bf_buddy_sword",
+  "name": "Buddy Sword",
+  "rarity": "rare",
+  "game": "BF"
+ },
+ {
+  "id": "bf_buddha_fruit",
+  "name": "Buddha Fruit",
+  "rarity": "epic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_quake_fruit",
+  "name": "Quake Fruit",
+  "rarity": "epic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_phoenix_fruit",
+  "name": "Phoenix Fruit",
+  "rarity": "epic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_portal_fruit",
+  "name": "Portal Fruit",
+  "rarity": "epic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_lightning_fruit",
+  "name": "Lightning Fruit",
+  "rarity": "epic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_rengoku",
+  "name": "Rengoku",
+  "rarity": "epic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_saber",
+  "name": "Saber",
+  "rarity": "epic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_yama",
+  "name": "Yama",
+  "rarity": "epic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_tushita",
+  "name": "Tushita",
+  "rarity": "epic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_blizzard_fruit",
+  "name": "Blizzard Fruit",
+  "rarity": "epic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_sound_fruit",
+  "name": "Sound Fruit",
+  "rarity": "epic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_pain_fruit",
+  "name": "Pain Fruit",
+  "rarity": "epic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_shizu",
+  "name": "Shizu",
+  "rarity": "epic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_midnight_blade",
+  "name": "Midnight Blade",
+  "rarity": "epic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_koko",
+  "name": "Koko",
+  "rarity": "epic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_canvander",
+  "name": "Canvander",
+  "rarity": "epic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_dark_dagger",
+  "name": "Dark Dagger",
+  "rarity": "epic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_fox_lamp",
+  "name": "Fox Lamp",
+  "rarity": "epic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_spider_fruit",
+  "name": "Spider Fruit",
+  "rarity": "epic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_love_fruit",
+  "name": "Love Fruit",
+  "rarity": "epic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_creation_fruit",
+  "name": "Creation Fruit",
+  "rarity": "epic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_dough_fruit",
+  "name": "Dough Fruit",
+  "rarity": "legendary",
+  "game": "BF"
+ },
+ {
+  "id": "bf_leopard_fruit",
+  "name": "Leopard Fruit",
+  "rarity": "legendary",
+  "game": "BF"
+ },
+ {
+  "id": "bf_t_rex_fruit",
+  "name": "T-Rex Fruit",
+  "rarity": "legendary",
+  "game": "BF"
+ },
+ {
+  "id": "bf_venom_fruit",
+  "name": "Venom Fruit",
+  "rarity": "legendary",
+  "game": "BF"
+ },
+ {
+  "id": "bf_shadow_fruit",
+  "name": "Shadow Fruit",
+  "rarity": "legendary",
+  "game": "BF"
+ },
+ {
+  "id": "bf_cursed_dual_katana",
+  "name": "Cursed Dual Katana",
+  "rarity": "legendary",
+  "game": "BF"
+ },
+ {
+  "id": "bf_true_triple_katana",
+  "name": "True Triple Katana",
+  "rarity": "legendary",
+  "game": "BF"
+ },
+ {
+  "id": "bf_gravity_fruit",
+  "name": "Gravity Fruit",
+  "rarity": "legendary",
+  "game": "BF"
+ },
+ {
+  "id": "bf_spirit_fruit",
+  "name": "Spirit Fruit",
+  "rarity": "legendary",
+  "game": "BF"
+ },
+ {
+  "id": "bf_control_fruit",
+  "name": "Control Fruit",
+  "rarity": "legendary",
+  "game": "BF"
+ },
+ {
+  "id": "bf_mammoth_fruit",
+  "name": "Mammoth Fruit",
+  "rarity": "legendary",
+  "game": "BF"
+ },
+ {
+  "id": "bf_tiger_fruit",
+  "name": "Tiger Fruit",
+  "rarity": "legendary",
+  "game": "BF"
+ },
+ {
+  "id": "bf_hallow_scythe",
+  "name": "Hallow Scythe",
+  "rarity": "legendary",
+  "game": "BF"
+ },
+ {
+  "id": "bf_dragonheart",
+  "name": "Dragonheart",
+  "rarity": "legendary",
+  "game": "BF"
+ },
+ {
+  "id": "bf_dark_blade",
+  "name": "Dark Blade",
+  "rarity": "legendary",
+  "game": "BF"
+ },
+ {
+  "id": "bf_triple_dark_blade",
+  "name": "Triple Dark Blade",
+  "rarity": "legendary",
+  "game": "BF"
+ },
+ {
+  "id": "bf_gas_fruit",
+  "name": "Gas Fruit",
+  "rarity": "legendary",
+  "game": "BF"
+ },
+ {
+  "id": "bf_magnet_fruit",
+  "name": "Magnet Fruit",
+  "rarity": "legendary",
+  "game": "BF"
+ },
+ {
+  "id": "bf_kitsune_mask",
+  "name": "Kitsune Mask",
+  "rarity": "legendary",
+  "game": "BF"
+ },
+ {
+  "id": "bf_kitsune_fruit",
+  "name": "Kitsune Fruit",
+  "rarity": "mythic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_dragon_fruit",
+  "name": "Dragon Fruit",
+  "rarity": "mythic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_yeti_fruit",
+  "name": "Yeti Fruit",
+  "rarity": "mythic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_soul_fruit",
+  "name": "Soul Fruit",
+  "rarity": "mythic",
+  "game": "BF"
+ },
+ {
+  "id": "bf_leviathan_crown",
+  "name": "Leviathan Crown",
+  "rarity": "mythic",
+  "game": "BF"
+ },
+ {
+  "id": "ps2_regular_katana",
+  "name": "Regular Katana",
+  "rarity": "common",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_green_katana",
+  "name": "Green Katana",
+  "rarity": "common",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_fancy_katana",
+  "name": "Fancy Katana",
+  "rarity": "common",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_water_katana",
+  "name": "Water Katana",
+  "rarity": "common",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_wind_katana",
+  "name": "Wind Katana",
+  "rarity": "uncommon",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_flame_katana",
+  "name": "Flame Katana",
+  "rarity": "uncommon",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_lightning_katana",
+  "name": "Lightning Katana",
+  "rarity": "uncommon",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_mist_katana",
+  "name": "Mist Katana",
+  "rarity": "uncommon",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_snow_katana",
+  "name": "Snow Katana",
+  "rarity": "uncommon",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_cloud_katana",
+  "name": "Cloud Katana",
+  "rarity": "uncommon",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_waterfall_katana",
+  "name": "Waterfall Katana",
+  "rarity": "uncommon",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_butterfly_katana",
+  "name": "Butterfly Katana",
+  "rarity": "uncommon",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_insect_katana",
+  "name": "Insect Katana",
+  "rarity": "rare",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_sound_katanas",
+  "name": "Sound Katanas",
+  "rarity": "rare",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_love_katana",
+  "name": "Love Katana",
+  "rarity": "rare",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_beast_katanas",
+  "name": "Beast Katanas",
+  "rarity": "rare",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_tornadic_katana",
+  "name": "Tornadic Katana",
+  "rarity": "rare",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_volcanic_katana",
+  "name": "Volcanic Katana",
+  "rarity": "rare",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_polar_katana",
+  "name": "Polar Katana",
+  "rarity": "rare",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_giyu_s_water_katana",
+  "name": "Giyu's Water Katana",
+  "rarity": "rare",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_thundercloud_katana",
+  "name": "Thundercloud Katana",
+  "rarity": "epic",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_golden_katana",
+  "name": "Golden Katana",
+  "rarity": "epic",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_champion_katana",
+  "name": "Champion Katana",
+  "rarity": "epic",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_devourer_katana",
+  "name": "Devourer Katana",
+  "rarity": "epic",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_sanemi",
+  "name": "Sanemi",
+  "rarity": "epic",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_giyu",
+  "name": "Giyu",
+  "rarity": "epic",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_polar_scythe",
+  "name": "Polar Scythe",
+  "rarity": "legendary",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_rengoku",
+  "name": "Rengoku",
+  "rarity": "legendary",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_akeza",
+  "name": "Akeza",
+  "rarity": "legendary",
+  "game": "PS2"
+ },
+ {
+  "id": "ps2_enme",
+  "name": "Enme",
+  "rarity": "mythic",
+  "game": "PS2"
+ },
+ {
+  "id": "av_itaduri",
+  "name": "Itaduri",
+  "rarity": "rare",
+  "game": "AV"
+ },
+ {
+  "id": "av_todu",
+  "name": "Todu",
+  "rarity": "rare",
+  "game": "AV"
+ },
+ {
+  "id": "av_mechamar",
+  "name": "Mechamar",
+  "rarity": "rare",
+  "game": "AV"
+ },
+ {
+  "id": "av_noruto",
+  "name": "Noruto",
+  "rarity": "rare",
+  "game": "AV"
+ },
+ {
+  "id": "av_roku",
+  "name": "Roku",
+  "rarity": "rare",
+  "game": "AV"
+ },
+ {
+  "id": "av_ichiga",
+  "name": "Ichiga",
+  "rarity": "rare",
+  "game": "AV"
+ },
+ {
+  "id": "av_renguko",
+  "name": "Renguko",
+  "rarity": "rare",
+  "game": "AV"
+ },
+ {
+  "id": "av_akazo",
+  "name": "Akazo",
+  "rarity": "rare",
+  "game": "AV"
+ },
+ {
+  "id": "av_inosake",
+  "name": "Inosake",
+  "rarity": "rare",
+  "game": "AV"
+ },
+ {
+  "id": "av_chaso",
+  "name": "Chaso",
+  "rarity": "epic",
+  "game": "AV"
+ },
+ {
+  "id": "av_jag_o",
+  "name": "Jag-o",
+  "rarity": "epic",
+  "game": "AV"
+ },
+ {
+  "id": "av_genitsu",
+  "name": "Genitsu",
+  "rarity": "epic",
+  "game": "AV"
+ },
+ {
+  "id": "av_itochi",
+  "name": "Itochi",
+  "rarity": "epic",
+  "game": "AV"
+ },
+ {
+  "id": "av_kokashi",
+  "name": "Kokashi",
+  "rarity": "epic",
+  "game": "AV"
+ },
+ {
+  "id": "av_giyu",
+  "name": "Giyu",
+  "rarity": "epic",
+  "game": "AV"
+ },
+ {
+  "id": "av_elastic_pirate",
+  "name": "Elastic Pirate",
+  "rarity": "epic",
+  "game": "AV"
+ },
+ {
+  "id": "av_hei_black_dragon",
+  "name": "Hei (Black Dragon)",
+  "rarity": "epic",
+  "game": "AV"
+ },
+ {
+  "id": "av_monkey_king_awakened",
+  "name": "Monkey King (Awakened)",
+  "rarity": "epic",
+  "game": "AV"
+ },
+ {
+  "id": "av_gujo",
+  "name": "Gujo",
+  "rarity": "legendary",
+  "game": "AV"
+ },
+ {
+  "id": "av_jag_o_volcanic",
+  "name": "Jag-o (Volcanic)",
+  "rarity": "legendary",
+  "game": "AV"
+ },
+ {
+  "id": "av_chaso_blood_curse",
+  "name": "Chaso (Blood Curse)",
+  "rarity": "legendary",
+  "game": "AV"
+ },
+ {
+  "id": "av_noruto_sage",
+  "name": "Noruto (Sage)",
+  "rarity": "legendary",
+  "game": "AV"
+ },
+ {
+  "id": "av_renguko_purgatory",
+  "name": "Renguko (Purgatory)",
+  "rarity": "legendary",
+  "game": "AV"
+ },
+ {
+  "id": "av_obita_awakened",
+  "name": "Obita (Awakened)",
+  "rarity": "legendary",
+  "game": "AV"
+ },
+ {
+  "id": "av_kempache_feral",
+  "name": "Kempache (Feral)",
+  "rarity": "legendary",
+  "game": "AV"
+ },
+ {
+  "id": "av_medusa_gorgon",
+  "name": "Medusa (Gorgon)",
+  "rarity": "legendary",
+  "game": "AV"
+ },
+ {
+  "id": "av_arin_rumbling",
+  "name": "Arin (Rumbling)",
+  "rarity": "legendary",
+  "game": "AV"
+ },
+ {
+  "id": "av_alocard_vampire_king",
+  "name": "Alocard (Vampire King)",
+  "rarity": "legendary",
+  "game": "AV"
+ },
+ {
+  "id": "av_lord_friezo_emperor",
+  "name": "Lord Friezo (Emperor)",
+  "rarity": "legendary",
+  "game": "AV"
+ },
+ {
+  "id": "av_tuji_sorcerer_killer",
+  "name": "Tuji (Sorcerer Killer)",
+  "rarity": "mythic",
+  "game": "AV"
+ },
+ {
+  "id": "av_roku_super_3",
+  "name": "Roku (Super 3)",
+  "rarity": "mythic",
+  "game": "AV"
+ },
+ {
+  "id": "av_ichiga_true_release",
+  "name": "Ichiga (True Release)",
+  "rarity": "mythic",
+  "game": "AV"
+ },
+ {
+  "id": "av_gilgamesh",
+  "name": "Gilgamesh",
+  "rarity": "mythic",
+  "game": "AV"
+ },
+ {
+  "id": "av_saber_king_of_knights",
+  "name": "Saber (King of Knights)",
+  "rarity": "mythic",
+  "game": "AV"
+ },
+ {
+  "id": "aa_saka",
+  "name": "Saka",
+  "rarity": "epic",
+  "game": "AA"
+ },
+ {
+  "id": "aa_lulu",
+  "name": "Lulu",
+  "rarity": "epic",
+  "game": "AA"
+ },
+ {
+  "id": "aa_gazu",
+  "name": "Gazu",
+  "rarity": "epic",
+  "game": "AA"
+ },
+ {
+  "id": "aa_skeleton_knight",
+  "name": "Skeleton Knight",
+  "rarity": "epic",
+  "game": "AA"
+ },
+ {
+  "id": "aa_dark_mage",
+  "name": "Dark Mage",
+  "rarity": "epic",
+  "game": "AA"
+ },
+ {
+  "id": "aa_umbra",
+  "name": "Umbra",
+  "rarity": "epic",
+  "game": "AA"
+ },
+ {
+  "id": "aa_fox_ninja_sage",
+  "name": "Fox Ninja (Sage)",
+  "rarity": "epic",
+  "game": "AA"
+ },
+ {
+  "id": "aa_crimson_thief",
+  "name": "Crimson Thief",
+  "rarity": "epic",
+  "game": "AA"
+ },
+ {
+  "id": "aa_dragonslayer",
+  "name": "Dragonslayer",
+  "rarity": "epic",
+  "game": "AA"
+ },
+ {
+  "id": "aa_ashborn",
+  "name": "Ashborn",
+  "rarity": "epic",
+  "game": "AA"
+ },
+ {
+  "id": "aa_cursed_king",
+  "name": "Cursed King",
+  "rarity": "epic",
+  "game": "AA"
+ },
+ {
+  "id": "aa_fiend_girl",
+  "name": "Fiend Girl",
+  "rarity": "epic",
+  "game": "AA"
+ },
+ {
+  "id": "aa_sea_god",
+  "name": "Sea God",
+  "rarity": "legendary",
+  "game": "AA"
+ },
+ {
+  "id": "aa_dracula",
+  "name": "Dracula",
+  "rarity": "legendary",
+  "game": "AA"
+ },
+ {
+  "id": "aa_infinity_mage",
+  "name": "Infinity Mage",
+  "rarity": "legendary",
+  "game": "AA"
+ },
+ {
+  "id": "aa_shadowgirl",
+  "name": "Shadowgirl",
+  "rarity": "legendary",
+  "game": "AA"
+ },
+ {
+  "id": "aa_snow_reaper",
+  "name": "Snow Reaper",
+  "rarity": "legendary",
+  "game": "AA"
+ },
+ {
+  "id": "aa_alien_king",
+  "name": "Alien King",
+  "rarity": "legendary",
+  "game": "AA"
+ },
+ {
+  "id": "aa_sorcerer_killer",
+  "name": "Sorcerer Killer",
+  "rarity": "legendary",
+  "game": "AA"
+ },
+ {
+  "id": "aa_fire_fist",
+  "name": "Fire Fist",
+  "rarity": "legendary",
+  "game": "AA"
+ },
+ {
+  "id": "aa_ice_queen",
+  "name": "Ice Queen",
+  "rarity": "legendary",
+  "game": "AA"
+ },
+ {
+  "id": "aa_golden_tyrant",
+  "name": "Golden Tyrant",
+  "rarity": "legendary",
+  "game": "AA"
+ },
+ {
+  "id": "aa_bubblegum",
+  "name": "Bubblegum",
+  "rarity": "legendary",
+  "game": "AA"
+ },
+ {
+  "id": "aa_mangaka",
+  "name": "Mangaka",
+  "rarity": "legendary",
+  "game": "AA"
+ },
+ {
+  "id": "aa_chance",
+  "name": "Chance",
+  "rarity": "legendary",
+  "game": "AA"
+ },
+ {
+  "id": "aa_golden_king",
+  "name": "Golden King",
+  "rarity": "mythic",
+  "game": "AA"
+ },
+ {
+  "id": "aa_pirate_king",
+  "name": "Pirate King",
+  "rarity": "mythic",
+  "game": "AA"
+ },
+ {
+  "id": "aa_sea_god_tyrant",
+  "name": "Sea God (Tyrant)",
+  "rarity": "mythic",
+  "game": "AA"
+ },
+ {
+  "id": "aa_jio_over_heaven",
+  "name": "JIO (Over Heaven)",
+  "rarity": "mythic",
+  "game": "AA"
+ },
+ {
+  "id": "aa_bunny",
+  "name": "Bunny",
+  "rarity": "common",
+  "game": "AA"
+ },
+ {
+  "id": "aa_cotton",
+  "name": "Cotton",
+  "rarity": "common",
+  "game": "AA"
+ },
+ {
+  "id": "aa_dolphin",
+  "name": "Dolphin",
+  "rarity": "common",
+  "game": "AA"
+ },
+ {
+  "id": "aa_johna",
+  "name": "Johna",
+  "rarity": "common",
+  "game": "AA"
+ },
+ {
+  "id": "aa_doll",
+  "name": "Doll",
+  "rarity": "uncommon",
+  "game": "AA"
+ },
+ {
+  "id": "aa_experiment_x",
+  "name": "Experiment X",
+  "rarity": "uncommon",
+  "game": "AA"
+ },
+ {
+  "id": "aa_waterfist",
+  "name": "Waterfist",
+  "rarity": "uncommon",
+  "game": "AA"
+ },
+ {
+  "id": "aa_bulby",
+  "name": "Bulby",
+  "rarity": "uncommon",
+  "game": "AA"
+ },
+ {
+  "id": "aa_donut",
+  "name": "Donut",
+  "rarity": "uncommon",
+  "game": "AA"
+ },
+ {
+  "id": "aa_commander",
+  "name": "Commander",
+  "rarity": "rare",
+  "game": "AA"
+ },
+ {
+  "id": "aa_cold_mage",
+  "name": "Cold Mage",
+  "rarity": "rare",
+  "game": "AA"
+ },
+ {
+  "id": "aa_martial_demon",
+  "name": "Martial Demon",
+  "rarity": "rare",
+  "game": "AA"
+ },
+ {
+  "id": "aa_wind_dragon",
+  "name": "Wind Dragon",
+  "rarity": "rare",
+  "game": "AA"
+ },
+ {
+  "id": "aa_black_blade",
+  "name": "Black Blade",
+  "rarity": "rare",
+  "game": "AA"
+ },
+ {
+  "id": "aa_berserker",
+  "name": "Berserker",
+  "rarity": "rare",
+  "game": "AA"
+ },
+ {
+  "id": "aotr_braus_family",
+  "name": "Braus Family",
+  "rarity": "uncommon",
+  "game": "AOTR"
+ },
+ {
+  "id": "aotr_arlert_family",
+  "name": "Arlert Family",
+  "rarity": "uncommon",
+  "game": "AOTR"
+ },
+ {
+  "id": "aotr_zoe_family",
+  "name": "Zoe Family",
+  "rarity": "uncommon",
+  "game": "AOTR"
+ },
+ {
+  "id": "aotr_finger_family",
+  "name": "Finger Family",
+  "rarity": "uncommon",
+  "game": "AOTR"
+ },
+ {
+  "id": "aotr_leonhart_family",
+  "name": "Leonhart Family",
+  "rarity": "rare",
+  "game": "AOTR"
+ },
+ {
+  "id": "aotr_braun_family",
+  "name": "Braun Family",
+  "rarity": "rare",
+  "game": "AOTR"
+ },
+ {
+  "id": "aotr_galliard_family",
+  "name": "Galliard Family",
+  "rarity": "rare",
+  "game": "AOTR"
+ },
+ {
+  "id": "aotr_reiss_family",
+  "name": "Reiss Family",
+  "rarity": "rare",
+  "game": "AOTR"
+ },
+ {
+  "id": "aotr_attack_serum",
+  "name": "Attack Serum",
+  "rarity": "epic",
+  "game": "AOTR"
+ },
+ {
+  "id": "aotr_armored_serum",
+  "name": "Armored Serum",
+  "rarity": "epic",
+  "game": "AOTR"
+ },
+ {
+  "id": "aotr_female_serum",
+  "name": "Female Serum",
+  "rarity": "epic",
+  "game": "AOTR"
+ },
+ {
+  "id": "aotr_colossal_serum",
+  "name": "Colossal Serum",
+  "rarity": "epic",
+  "game": "AOTR"
+ },
+ {
+  "id": "aotr_attack_titan",
+  "name": "Attack Titan",
+  "rarity": "legendary",
+  "game": "AOTR"
+ },
+ {
+  "id": "aotr_colossal_titan",
+  "name": "Colossal Titan",
+  "rarity": "legendary",
+  "game": "AOTR"
+ },
+ {
+  "id": "aotr_warhammer_titan",
+  "name": "Warhammer Titan",
+  "rarity": "legendary",
+  "game": "AOTR"
+ },
+ {
+  "id": "aotr_ackerman_family",
+  "name": "Ackerman Family",
+  "rarity": "legendary",
+  "game": "AOTR"
+ },
+ {
+  "id": "aotr_beast_titan",
+  "name": "Beast Titan",
+  "rarity": "legendary",
+  "game": "AOTR"
+ },
+ {
+  "id": "aotr_armored_titan",
+  "name": "Armored Titan",
+  "rarity": "legendary",
+  "game": "AOTR"
+ },
+ {
+  "id": "aotr_female_titan",
+  "name": "Female Titan",
+  "rarity": "legendary",
+  "game": "AOTR"
+ },
+ {
+  "id": "astd_blossom",
+  "name": "Blossom",
+  "rarity": "common",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_boulder_li",
+  "name": "Boulder Li",
+  "rarity": "common",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_exp_i",
+  "name": "EXP I",
+  "rarity": "common",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_ikki",
+  "name": "Ikki",
+  "rarity": "common",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_jon_jo",
+  "name": "Jon Jo",
+  "rarity": "common",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_kid_zaruto",
+  "name": "Kid Zaruto",
+  "rarity": "common",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_koku_kid",
+  "name": "Koku (Kid)",
+  "rarity": "common",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_sonku",
+  "name": "Sonku",
+  "rarity": "common",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_borul",
+  "name": "Borul",
+  "rarity": "uncommon",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_bug_soldier_iii",
+  "name": "Bug Soldier III",
+  "rarity": "uncommon",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_bug_soldier_iv",
+  "name": "Bug Soldier IV",
+  "rarity": "uncommon",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_bug_soldier_v",
+  "name": "Bug Soldier V",
+  "rarity": "uncommon",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_koku_black",
+  "name": "Koku Black",
+  "rarity": "uncommon",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_mafia_boss",
+  "name": "Mafia Boss",
+  "rarity": "uncommon",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_ruffy_ts",
+  "name": "Ruffy TS",
+  "rarity": "uncommon",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_super_koku",
+  "name": "Super Koku",
+  "rarity": "uncommon",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_zaruto_sage",
+  "name": "Zaruto (Sage)",
+  "rarity": "uncommon",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_4_eye_sorcerer",
+  "name": "4-Eye Sorcerer",
+  "rarity": "rare",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_airren",
+  "name": "Airren",
+  "rarity": "rare",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_amen",
+  "name": "Amen",
+  "rarity": "rare",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_anti_magician_demon",
+  "name": "Anti Magician (DEMON)",
+  "rarity": "rare",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_anti_magician_super_dem",
+  "name": "Anti Magician (SUPER DEMON)",
+  "rarity": "rare",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_bellma_super_money_corp",
+  "name": "Bellma (SUPER Money Corp)",
+  "rarity": "rare",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_black_stache",
+  "name": "Black Stache",
+  "rarity": "rare",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_blazing_princess",
+  "name": "Blazing Princess",
+  "rarity": "rare",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_chain_avenger",
+  "name": "Chain Avenger",
+  "rarity": "rare",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_falcon_griffith",
+  "name": "Falcon (Griffith)",
+  "rarity": "rare",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_fire_king",
+  "name": "Fire King",
+  "rarity": "rare",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_flare_lord",
+  "name": "Flare Lord",
+  "rarity": "rare",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_freezer",
+  "name": "Freezer",
+  "rarity": "rare",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_abarai6",
+  "name": "Abarai",
+  "rarity": "epic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_abyss_researcher",
+  "name": "Abyss Researcher",
+  "rarity": "epic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_admin",
+  "name": "Admin",
+  "rarity": "epic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_alien_soldier_friend",
+  "name": "Alien Soldier (Friend)",
+  "rarity": "epic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_anti_magician_demon_arm",
+  "name": "Anti Magician (Demon Arm)",
+  "rarity": "epic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_baby_vegu_iii",
+  "name": "Baby Vegu III",
+  "rarity": "epic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_beardcutter",
+  "name": "Beardcutter",
+  "rarity": "epic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_becky",
+  "name": "Becky",
+  "rarity": "epic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_black_sun",
+  "name": "Black Sun",
+  "rarity": "epic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_blue_satan",
+  "name": "Blue Satan",
+  "rarity": "epic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_bobblehead",
+  "name": "Bobblehead",
+  "rarity": "epic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_borul_supa_ii",
+  "name": "Borul (SUPA II)",
+  "rarity": "epic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_boss_sorcerer_output",
+  "name": "Boss Sorcerer (Output)",
+  "rarity": "epic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_bot_12_lab",
+  "name": "BOT 12 Lab",
+  "rarity": "epic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_box",
+  "name": "BOX",
+  "rarity": "epic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_bright_reaper",
+  "name": "Bright Reaper",
+  "rarity": "epic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_buddha_navy",
+  "name": "Buddha Navy",
+  "rarity": "epic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_airren_final",
+  "name": "Airren (Final)",
+  "rarity": "legendary",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_akasa_ts",
+  "name": "Akasa (TS)",
+  "rarity": "legendary",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_alexis_omega",
+  "name": "Alexis (OMEGA)",
+  "rarity": "legendary",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_alien_boss",
+  "name": "Alien Boss",
+  "rarity": "legendary",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_aqua_koku_red_spirit",
+  "name": "Aqua Koku (Red Spirit)",
+  "rarity": "legendary",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_aqua_koku",
+  "name": "Aqua Koku",
+  "rarity": "legendary",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_baby_vegu_ii",
+  "name": "Baby Vegu II",
+  "rarity": "legendary",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_baby_vegu",
+  "name": "Baby Vegu",
+  "rarity": "legendary",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_black_stache_timeskip",
+  "name": "Black Stache (Timeskip)",
+  "rarity": "legendary",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_blazing_prince_djinn",
+  "name": "Blazing Prince (Djinn)",
+  "rarity": "legendary",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_boo_evil",
+  "name": "Boo (Evil)",
+  "rarity": "legendary",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_borul_iv_alternative",
+  "name": "Borul IV (Alternative)",
+  "rarity": "legendary",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_boulder_li_5th_gate",
+  "name": "Boulder Li (5th Gate)",
+  "rarity": "legendary",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_beast_spawner",
+  "name": "Beast Spawner",
+  "rarity": "mythic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_borul_supa_iii",
+  "name": "Borul (SUPA III)",
+  "rarity": "mythic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_death",
+  "name": "Death",
+  "rarity": "mythic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_devil",
+  "name": "Devil",
+  "rarity": "mythic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_ikki_potent_awaken",
+  "name": "Ikki Potent (Awaken)",
+  "rarity": "mythic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_kogan_adult_beast",
+  "name": "Kogan Adult (BEAST)",
+  "rarity": "mythic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_koro_f_iii",
+  "name": "Koro F III",
+  "rarity": "mythic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_kosuke_ss",
+  "name": "Kosuke (SS)",
+  "rarity": "mythic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_metal_freezer",
+  "name": "Metal Freezer",
+  "rarity": "mythic",
+  "game": "ASTD"
+ },
+ {
+  "id": "astd_perfect_insect",
+  "name": "Perfect Insect",
+  "rarity": "mythic",
+  "game": "ASTD"
+ },
+ {
+  "id": "dqr_apprentice_staff",
+  "name": "Apprentice Staff",
+  "rarity": "common",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_arcane_greatstaff",
+  "name": "Arcane Greatstaff",
+  "rarity": "common",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_azerite_greatstaff",
+  "name": "Azerite Greatstaff",
+  "rarity": "common",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_dual_frozen_blades",
+  "name": "Dual Frozen Blades",
+  "rarity": "common",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_dual_royal_axes",
+  "name": "Dual Royal Axes",
+  "rarity": "common",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_empowered_crystal_blade",
+  "name": "Empowered Crystal Blade",
+  "rarity": "common",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_hope_s_triumph",
+  "name": "Hope's Triumph",
+  "rarity": "common",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_jade_spelldagger",
+  "name": "Jade Spelldagger",
+  "rarity": "common",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_ruby_greatsword",
+  "name": "Ruby Greatsword",
+  "rarity": "common",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_sapphire_greatstaff",
+  "name": "Sapphire Greatstaff",
+  "rarity": "common",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_bioforged_greataxe",
+  "name": "Bioforged Greataxe",
+  "rarity": "uncommon",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_bioforged_reinforced_sli",
+  "name": "Bioforged Reinforced Slicer",
+  "rarity": "uncommon",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_dual_toxic_daggers",
+  "name": "Dual Toxic Daggers",
+  "rarity": "uncommon",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_elementalist_staff",
+  "name": "Elementalist Staff",
+  "rarity": "uncommon",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_hextech_greataxe",
+  "name": "Hextech Greataxe",
+  "rarity": "uncommon",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_mighty_fusion_spellblade",
+  "name": "Mighty Fusion Spellblade",
+  "rarity": "uncommon",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_poison_spear",
+  "name": "Poison Spear",
+  "rarity": "uncommon",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_sapphire_stone_wand",
+  "name": "Sapphire Stone Wand",
+  "rarity": "uncommon",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_sharktooth_blade",
+  "name": "Sharktooth Blade",
+  "rarity": "uncommon",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_toxic_spellscythe",
+  "name": "Toxic Spellscythe",
+  "rarity": "uncommon",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_ancient_lava_axe",
+  "name": "Ancient Lava Axe",
+  "rarity": "rare",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_aquatic_scimitars",
+  "name": "Aquatic Scimitars",
+  "rarity": "rare",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_enchanted_sea_daggers",
+  "name": "Enchanted Sea Daggers",
+  "rarity": "rare",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_lava_shard_staff",
+  "name": "Lava Shard Staff",
+  "rarity": "rare",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_lava_spellblade",
+  "name": "Lava Spellblade",
+  "rarity": "rare",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_lava_tendril_pike",
+  "name": "Lava Tendril Pike",
+  "rarity": "rare",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_serpent_pike",
+  "name": "Serpent Pike",
+  "rarity": "rare",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_solar_essence_staff",
+  "name": "Solar Essence Staff",
+  "rarity": "rare",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_solar_greatsword",
+  "name": "Solar Greatsword",
+  "rarity": "rare",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_void_greatsword",
+  "name": "Void Greatsword",
+  "rarity": "rare",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_void_spell_blade",
+  "name": "Void Spell Blade",
+  "rarity": "rare",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_dracani_royal_glaive",
+  "name": "Dracani Royal Glaive",
+  "rarity": "epic",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_fungal_lance",
+  "name": "Fungal Lance",
+  "rarity": "epic",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_fungal_pike",
+  "name": "Fungal Pike",
+  "rarity": "epic",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_fungal_staff",
+  "name": "Fungal Staff",
+  "rarity": "epic",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_fungal_warhammer",
+  "name": "Fungal Warhammer",
+  "rarity": "epic",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_ice_spellblade",
+  "name": "Ice Spellblade",
+  "rarity": "epic",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_norse_greataxe",
+  "name": "Norse Greataxe",
+  "rarity": "epic",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_oathsworn_hammer",
+  "name": "Oathsworn Hammer",
+  "rarity": "epic",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_oathsworn_sword_and_shie",
+  "name": "Oathsworn Sword And Shield",
+  "rarity": "epic",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_viking_shield",
+  "name": "Viking Shield",
+  "rarity": "epic",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_eldenbark_greatsword",
+  "name": "Eldenbark Greatsword",
+  "rarity": "legendary",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_galactic_pike",
+  "name": "Galactic Pike",
+  "rarity": "legendary",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_gildenscale_oath_and_aeg",
+  "name": "Gildenscale Oath And Aegis",
+  "rarity": "legendary",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_gungnir",
+  "name": "Gungnir",
+  "rarity": "legendary",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_inventor_s_greatsword",
+  "name": "Inventor's Greatsword",
+  "rarity": "legendary",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_lava_king_s_warscythe",
+  "name": "Lava King's Warscythe",
+  "rarity": "legendary",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_mjolnir",
+  "name": "Mjolnir",
+  "rarity": "legendary",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_hofund",
+  "name": "Hofund",
+  "rarity": "mythic",
+  "game": "DQR"
+ },
+ {
+  "id": "dqr_laevateinn",
+  "name": "Laevateinn",
+  "rarity": "mythic",
+  "game": "DQR"
+ },
+ {
+  "id": "vault_solara",
+  "name": "Solara",
+  "rarity": "mythic",
+  "game": "Midnight"
+ },
+ {
+  "id": "vault_vesper",
+  "name": "Vesper",
+  "rarity": "mythic",
+  "game": "Midnight"
+ },
+ {
+  "id": "vault_nivalis",
+  "name": "Nivalis",
+  "rarity": "mythic",
+  "game": "Midnight"
+ },
+ {
+  "id": "sb_soot",
+  "name": "Soot",
+  "rarity": "common",
+  "game": "Starbound",
+  "crew": "Ember Forge"
+ },
+ {
+  "id": "sb_wick",
+  "name": "Wick",
+  "rarity": "uncommon",
+  "game": "Starbound",
+  "crew": "Ember Forge"
+ },
+ {
+  "id": "sb_kilna",
+  "name": "Kilna",
+  "rarity": "rare",
+  "game": "Starbound",
+  "crew": "Ember Forge"
+ },
+ {
+  "id": "sb_bront",
+  "name": "Bront",
+  "rarity": "epic",
+  "game": "Starbound",
+  "crew": "Ember Forge"
+ },
+ {
+  "id": "sb_pyralis",
+  "name": "Pyralis",
+  "rarity": "legendary",
+  "game": "Starbound",
+  "crew": "Ember Forge"
+ },
+ {
+  "id": "sb_buoy",
+  "name": "Buoy",
+  "rarity": "common",
+  "game": "Starbound",
+  "crew": "Reef Patrol"
+ },
+ {
+  "id": "sb_rilla",
+  "name": "Rilla",
+  "rarity": "uncommon",
+  "game": "Starbound",
+  "crew": "Reef Patrol"
+ },
+ {
+  "id": "sb_skiff",
+  "name": "Skiff",
+  "rarity": "rare",
+  "game": "Starbound",
+  "crew": "Reef Patrol"
+ },
+ {
+  "id": "sb_kelpie",
+  "name": "Kelpie",
+  "rarity": "epic",
+  "game": "Starbound",
+  "crew": "Reef Patrol"
+ },
+ {
+  "id": "sb_marivar",
+  "name": "Marivar",
+  "rarity": "legendary",
+  "game": "Starbound",
+  "crew": "Reef Patrol"
+ },
+ {
+  "id": "sb_pipkin",
+  "name": "Pipkin",
+  "rarity": "common",
+  "game": "Starbound",
+  "crew": "Moss Circuit"
+ },
+ {
+  "id": "sb_bulbi",
+  "name": "Bulbi",
+  "rarity": "uncommon",
+  "game": "Starbound",
+  "crew": "Moss Circuit"
+ },
+ {
+  "id": "sb_tallo",
+  "name": "Tallo",
+  "rarity": "rare",
+  "game": "Starbound",
+  "crew": "Moss Circuit"
+ },
+ {
+  "id": "sb_sprigga",
+  "name": "Sprigga",
+  "rarity": "epic",
+  "game": "Starbound",
+  "crew": "Moss Circuit"
+ },
+ {
+  "id": "sb_fernox",
+  "name": "Fernox",
+  "rarity": "legendary",
+  "game": "Starbound",
+  "crew": "Moss Circuit"
+ },
+ {
+  "id": "sb_dusk",
+  "name": "Dusk",
+  "rarity": "common",
+  "game": "Starbound",
+  "crew": "Moon Couriers"
+ },
+ {
+  "id": "sb_luma",
+  "name": "Luma",
+  "rarity": "uncommon",
+  "game": "Starbound",
+  "crew": "Moon Couriers"
+ },
+ {
+  "id": "sb_kestrel",
+  "name": "Kestrel",
+  "rarity": "rare",
+  "game": "Starbound",
+  "crew": "Moon Couriers"
+ },
+ {
+  "id": "sb_orbita",
+  "name": "Orbita",
+  "rarity": "epic",
+  "game": "Starbound",
+  "crew": "Moon Couriers"
+ },
+ {
+  "id": "sb_nyther",
+  "name": "Nyther",
+  "rarity": "legendary",
+  "game": "Starbound",
+  "crew": "Moon Couriers"
+ },
+ {
+  "id": "sb_crumb",
+  "name": "Crumb",
+  "rarity": "common",
+  "game": "Starbound",
+  "crew": "Honey Guard"
+ },
+ {
+  "id": "sb_pollen",
+  "name": "Pollen",
+  "rarity": "uncommon",
+  "game": "Starbound",
+  "crew": "Honey Guard"
+ },
+ {
+  "id": "sb_mellis",
+  "name": "Mellis",
+  "rarity": "rare",
+  "game": "Starbound",
+  "crew": "Honey Guard"
+ },
+ {
+  "id": "sb_hexley",
+  "name": "Hexley",
+  "rarity": "epic",
+  "game": "Starbound",
+  "crew": "Honey Guard"
+ },
+ {
+  "id": "sb_ambros",
+  "name": "Ambros",
+  "rarity": "legendary",
+  "game": "Starbound",
+  "crew": "Honey Guard"
+ },
+ {
+  "id": "sb_floe",
+  "name": "Floe",
+  "rarity": "common",
+  "game": "Starbound",
+  "crew": "Frost Harbor"
+ },
+ {
+  "id": "sb_sleet",
+  "name": "Sleet",
+  "rarity": "uncommon",
+  "game": "Starbound",
+  "crew": "Frost Harbor"
+ },
+ {
+  "id": "sb_briska",
+  "name": "Briska",
+  "rarity": "rare",
+  "game": "Starbound",
+  "crew": "Frost Harbor"
+ },
+ {
+  "id": "sb_fjell",
+  "name": "Fjell",
+  "rarity": "epic",
+  "game": "Starbound",
+  "crew": "Frost Harbor"
+ },
+ {
+  "id": "sb_iskora",
+  "name": "Iskora",
+  "rarity": "legendary",
+  "game": "Starbound",
+  "crew": "Frost Harbor"
+ },
+ {
+  "id": "sb_bud",
+  "name": "Bud",
+  "rarity": "common",
+  "game": "Starbound",
+  "crew": "Rose Bandits"
+ },
+ {
+  "id": "sb_petala",
+  "name": "Petala",
+  "rarity": "uncommon",
+  "game": "Starbound",
+  "crew": "Rose Bandits"
+ },
+ {
+  "id": "sb_briar",
+  "name": "Briar",
+  "rarity": "rare",
+  "game": "Starbound",
+  "crew": "Rose Bandits"
+ },
+ {
+  "id": "sb_vinta",
+  "name": "Vinta",
+  "rarity": "epic",
+  "game": "Starbound",
+  "crew": "Rose Bandits"
+ },
+ {
+  "id": "sb_rosethorn",
+  "name": "Rosethorn",
+  "rarity": "legendary",
+  "game": "Starbound",
+  "crew": "Rose Bandits"
+ },
+ {
+  "id": "sb_zap",
+  "name": "Zap",
+  "rarity": "common",
+  "game": "Starbound",
+  "crew": "Storm Riders"
+ },
+ {
+  "id": "sb_volti",
+  "name": "Volti",
+  "rarity": "uncommon",
+  "game": "Starbound",
+  "crew": "Storm Riders"
+ },
+ {
+  "id": "sb_arcus",
+  "name": "Arcus",
+  "rarity": "rare",
+  "game": "Starbound",
+  "crew": "Storm Riders"
+ },
+ {
+  "id": "sb_blitzel",
+  "name": "Blitzel",
+  "rarity": "epic",
+  "game": "Starbound",
+  "crew": "Storm Riders"
+ },
+ {
+  "id": "sb_tempra",
+  "name": "Tempra",
+  "rarity": "mythic",
+  "game": "Starbound",
+  "crew": "Storm Riders"
+ },
+ {
+  "id": "sb_ochre",
+  "name": "Ochre",
+  "rarity": "common",
+  "game": "Starbound",
+  "crew": "Dune Scouts"
+ },
+ {
+  "id": "sb_tavi",
+  "name": "Tavi",
+  "rarity": "uncommon",
+  "game": "Starbound",
+  "crew": "Dune Scouts"
+ },
+ {
+  "id": "sb_sirocco",
+  "name": "Sirocco",
+  "rarity": "rare",
+  "game": "Starbound",
+  "crew": "Dune Scouts"
+ },
+ {
+  "id": "sb_basalt",
+  "name": "Basalt",
+  "rarity": "epic",
+  "game": "Starbound",
+  "crew": "Dune Scouts"
+ },
+ {
+  "id": "sb_sunspire",
+  "name": "Sunspire",
+  "rarity": "mythic",
+  "game": "Starbound",
+  "crew": "Dune Scouts"
+ },
+ {
+  "id": "sb_hush",
+  "name": "Hush",
+  "rarity": "common",
+  "game": "Starbound",
+  "crew": "Void Choir"
+ },
+ {
+  "id": "sb_echo",
+  "name": "Echo",
+  "rarity": "uncommon",
+  "game": "Starbound",
+  "crew": "Void Choir"
+ },
+ {
+  "id": "sb_virel",
+  "name": "Virel",
+  "rarity": "rare",
+  "game": "Starbound",
+  "crew": "Void Choir"
+ },
+ {
+  "id": "sb_chroma",
+  "name": "Chroma",
+  "rarity": "epic",
+  "game": "Starbound",
+  "crew": "Void Choir"
+ },
+ {
+  "id": "sb_noctelle",
+  "name": "Noctelle",
+  "rarity": "mythic",
+  "game": "Starbound",
+  "crew": "Void Choir"
+ }
+]
